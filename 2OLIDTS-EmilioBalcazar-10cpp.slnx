@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="2OLIDTS-EmilioBalcazar-10cpp/2OLIDTS-EmilioBalcazar-10cpp.vcxproj" />
+</Solution>
